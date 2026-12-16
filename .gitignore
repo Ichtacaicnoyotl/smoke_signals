@@ -1,0 +1,18 @@
+# Build outputs
+build/
+examples/*/build/
+*.o
+*.elf
+*.bin
+!release/*.bin
+
+# Generated OpenOCD flash script
+direct_flash.tcl
+
+# Device firmware backups and the device registry.
+# The factory image is PROPRIETARY to the manufacturer — never commit it.
+# devices.json also contains your hardware's unique chip IDs.
+firmware/
+
+# Python
+__pycache__/
