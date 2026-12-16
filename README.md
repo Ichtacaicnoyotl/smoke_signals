@@ -1,4 +1,4 @@
-# meshtastic-vape-display
+# smoke_signals
 
 Turn a disposable vape into a **Meshtastic display and keyboard**, over three
 wires, with **no changes to Meshtastic itself**.
